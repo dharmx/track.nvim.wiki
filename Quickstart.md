@@ -68,7 +68,9 @@ use `on_choose` for each UI to override that.
 Just pass an `exclude` list into the setup function.
 
 ```lua
--- we use lua regexp for this
+-- we use Lua patterns for this
+-- see: https://www.lua.org/pil/20.1.html
+-- see: https://www.lua.org/pil/20.2.html
 require("track").setup({
   exclude = {
     vim.env.XDG_CONFIG_HOME .. "/nvim/.*", -- always skip
@@ -143,9 +145,6 @@ module provides.
 Then pass `attach_mappings` into the setup function.
 
 ```lua
--- we use Lua patterns for this
--- see: https://www.lua.org/pil/20.1.html
--- see: https://www.lua.org/pil/20.2.html
 require("track").setup({
   pickers = {
     views = {
