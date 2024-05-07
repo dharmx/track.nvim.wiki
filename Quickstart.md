@@ -143,21 +143,27 @@ module provides.
 Then pass `attach_mappings` into the setup function.
 
 ```lua
--- we use lua regexp for this
+-- we use Lua patterns for this
+-- see: https://www.lua.org/pil/20.1.html
+-- see: https://www.lua.org/pil/20.2.html
 require("track").setup({
-  attach_mappings = function(_, map)
-    local actions = require("telescope.actions") -- telescope builtin
-    map("n", "q", actions.close)
-    map("n", "v", actions.select_all)
+  pickers = {
+    views = {
+      attach_mappings = function(_, map)
+        local actions = require("telescope.actions") -- telescope builtin
+        map("n", "q", actions.close)
+        map("n", "v", actions.select_all)
 
-    local track_actions = require("telescope._extensions.track.actions") -- track.nvim builtin
-    map("n", "D", actions.select_all + track_actions.delete_view)
-    map("n", "dd", track_actions.delete_view)
-    map("n", "s", track_actions.change_mark_view)
-    map("n", "<C-b>", track_actions.delete_buffer)
-    map("n", "<C-j>", track_actions.move_view_next)
-    map("n", "<C-k>", track_actions.move_view_previous)
-    return true -- compulsory
-  end,
+        local track_actions = require("telescope._extensions.track.actions") -- track.nvim builtin
+        map("n", "D", actions.select_all + track_actions.delete_view)
+        map("n", "dd", track_actions.delete_view)
+        map("n", "s", track_actions.change_mark_view)
+        map("n", "<C-b>", track_actions.delete_buffer)
+        map("n", "<C-j>", track_actions.move_view_next)
+        map("n", "<C-k>", track_actions.move_view_previous)
+        return true -- compulsory
+      end,
+    },
+  },
 })
 ```
