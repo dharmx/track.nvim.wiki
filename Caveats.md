@@ -46,3 +46,8 @@ remove the first one from the UI or, `:Unmark term://eza\ --tree`.
 
 Just running the first command and then running `:Unmark` on it (may it be
 through a keymap) will likely not work (╥_╥)
+
+# Websites cannot be unmarked.
+
+There is no way of doing that (DUH). You'd need to open an UI and then press `dd`
+on the entry that is a website.
