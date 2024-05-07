@@ -54,3 +54,8 @@ Now, with bundles you just need to **stash** the current bundle which contains R
 and add tests/mocks.java, tests/fixtures.java and https://junit.com to the new bundle.
 
 This is similar to GIT branches. You create feature branches for working on them separately.
+
+# Mark
+
+The actual URIs that will be used as bookmarks. Note that you can virtually add anything to this. Files, terminal commands,
+manpages, websites, media files, etc.
