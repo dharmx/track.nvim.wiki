@@ -83,11 +83,6 @@ require("track").setup({
 Note that, Lua patterns are used for this normal regex expressions will not completely
 work.
 
-# Q. How do I unmark a website?
-
-There's is no way of doing that. You'd need to open an UI and then press `dd`
-on the entry that is a website.
-
 ### Q. What are serial mappings?
 
 Open any UI and then press any entry's line number and it'll run the
