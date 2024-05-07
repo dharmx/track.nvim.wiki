@@ -25,3 +25,32 @@ for working on specific parts of your project (say).
 The credit to this idea goes to [@nikfp](https://github.com/nikfp).
 
 ![snip-1715088308-1920x1080](https://github.com/dharmx/track.nvim/assets/80379926/851b9656-37f3-4e1d-a8f3-dec6e63da496)
+
+# Root
+
+Root represents a directory in track.nvim. This is synonymous to current working directory.
+A root will contain a map of bundles and the bundles will contain marks. A root will
+also contain a `main` key which (just like GIT) will be the default bundle of the root.
+
+A `Root` will always contain a `main` bundle which is not removable.
+
+# Bundle
+
+A virtual marks list. Allows one to create different versions of marks that
+is better suited to a part of a project that you might be working on.
+
+Consider the following example for instance.
+
+Working at documenting your project will require you to frequent
+README.md, CONRIBUTING.md and doc/index.html (say) files and writing tests for your project
+would require you to frequent the tests/mocks.java, tests/fixtures.java and https://junit.com
+files and sites.
+
+Normally, without bundles one may put all project files in
+the mark-list or, remove files README.md, CONRIBUTING.md and doc/index.html and _then_ add
+tests/mocks.java, tests/fixtures.java and https://junit.com files and vice-versa. This adds overhead.
+
+Now, with bundles you just need to **stash** the current bundle which contains README.md, CONRIBUTING.md and doc/index.html
+and add tests/mocks.java, tests/fixtures.java and https://junit.com to the new bundle.
+
+This is similar to GIT branches. You create feature branches for working on them separately.
