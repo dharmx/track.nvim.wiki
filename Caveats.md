@@ -1,7 +1,7 @@
 Some features need special attention when using. Workarounds are always being on the way.
 But, for the time being be careful.
 
-# Marking when pad icons are enabled.
+## Marking when pad icons are enabled.
 
 If `Pad` UI has `disable_devicons` set to `false` then, file paths (not URIs) that contains
 spaces i.e. `~/Documents/cv for applying as reddit mod.md` then the file that will actually
@@ -13,11 +13,11 @@ and `~/Documents/cv for applying as reddit mod.md` will be saved.
 
 Be aware that, `config.pad.disable_devicons` is set to `true` by default.
 
-# Unmarking manpages and commands.
+## Unmarking manpages and commands.
 
 This might not work all the time. No fixes for this.
 
-# Marking `$ENV`.
+## Marking `$ENV`.
 
 This will work perfectly if you manually paste `$XDG_CONFIG_HOME/.config/mimeapps.list`
 (say) into the `pad` and then save it. But, to preserve `$ENV_VARS` when marking from
@@ -25,7 +25,7 @@ This will work perfectly if you manually paste `$XDG_CONFIG_HOME/.config/mimeapp
 
 So, `:Mark \$XDG_CONFIG_HOME/.config/mimeapps.list` will  work as expected.
 
-# Conflicts between commands.
+## Conflicts between commands.
 
 Say we mark two commands like the following (=ﾟ▽ﾟ)/
 
@@ -47,7 +47,7 @@ remove the first one from the UI or, `:Unmark term://eza\ --tree`.
 Just running the first command and then running `:Unmark` on it (may it be
 through a keymap) will likely not work (╥_╥)
 
-# Websites cannot be unmarked.
+## Websites cannot be unmarked.
 
 There is no way of doing that (DUH). You'd need to open an UI and then press `dd`
 on the entry that is a website.
