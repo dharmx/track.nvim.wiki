@@ -1,6 +1,6 @@
 Feature walk-through.
 
-# Q. How does tracking files work?
+## How do I start tracking files?
 
 - Create a mark by `:Mark`. You can map a key to it.
 - Now, open the telescope window by `:Track views`.
@@ -14,7 +14,7 @@ Feature walk-through.
 
 Note that, you can also track commands, man-pages and help-docs.
 
-# Q. How does bundles work?
+## How do bundles work?
 
 - Open `:Track bundles`.
 - If the picker is empty then the current directory is not being tracked.
@@ -31,7 +31,7 @@ Note that, you can also track commands, man-pages and help-docs.
 Note that, there can only be one `main` bundle and one **alternate** bundle. And,
 a bundle will always have a main bundle. It is not recommended to remove it.
 
-# Q. How do I mark a terminal command?
+## How do I mark a terminal command?
 
 - Open terminal by `:terminal ls /sys/class`
 - Alternatively, you can also do `:edit term://ls /sys/class`
@@ -40,7 +40,7 @@ a bundle will always have a main bundle. It is not recommended to remove it.
 
 See <samp>:help terminal</samp> for more details.
 
-# Q. How do I mark a command that'll run on a particular directory?
+## How do I mark a command that'll run on a particular directory?
 
 - Open terminal by `:edit term:///home/dharmx//rg --files \| awk -F'.' '{print $NF}'`
 - Then `:Mark` that buffer.
@@ -49,7 +49,7 @@ See <samp>:help terminal</samp> for more details.
 
 Note that, if you mark with `:edit` then you would only need to escape pipes i.e. `| -> \|`.
 
-# Q. What else can we mark?
+## What else can we mark?
 
 - You can mark websites i.e. `:Mark https://www.google.com/search?q=gnu+rule34`.
 - You can mark manpages i.e. `:Mark man://find(1)`.
@@ -63,7 +63,7 @@ This is because only a few filetypes are actually handled. For instance, marking
 PDF file and opening it won't open it in a PDF reader but in Neovim albeit you can
 use `on_choose` for each UI to override that.
 
-# Q. How do I exclude files that should not be marked?
+## How do I exclude files that should not be marked?
 
 Just pass an `exclude` list into the setup function.
 
@@ -83,7 +83,7 @@ require("track").setup({
 Note that, Lua patterns are used for this normal regex expressions will not completely
 work.
 
-### Q. What are serial mappings?
+## What are serial mappings?
 
 Open any UI and then press any entry's line number and it'll run the
 `config.{pickers.views,pickers.bundles,pad}.hooks.on_serial` callback on it.
@@ -104,7 +104,7 @@ require("track").setup({
 })
 ```
 
-# How do I link another Root into my bundle?
+## How do I link another `Root` into my bundle?
 
 Firstly, make sure you enable `switch_directory` option for `pad` and
 `pickers.views`.
@@ -135,7 +135,7 @@ link to it manually before.
 So, by default if you open `:Track pad` and press `3` then it should open the
 entry at that line number.
 
-# How to add custom mappings for telescope pickers?
+## How to add custom mappings for telescope pickers?
 
 Firstly, take a look at what functionalities `require("telescope._extensions.track.actions")`
 module provides.
