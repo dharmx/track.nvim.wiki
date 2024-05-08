@@ -19,3 +19,12 @@ vim.api.nvim_create_user_command("CycleMarkN", function()
   vim.cmd.SelectMark(index)
 end, {})
 ```
+
+## Select shortcuts.
+
+```lua
+for serial = 1, 9 do
+  local key = tostring(serial)
+  vim.keymap.set("n", "<space>" .. serial, "<cmd>SelectMark " .. serial .. "<cr>")
+end
+```
