@@ -5,14 +5,14 @@ Select the next `Mark` in the marks list.
 ```lua
 local index = 0
 
-cmd("CycleMarkP", function()
+vim.api.nvim_create_user_command("CycleMarkP", function()
   local _, bundle = require("track.util").root_and_bundle()
   if not bundle then return end
   index = math.max(index, math.min(#bundle.views, index)) % #bundle.views + 1
   vim.cmd.SelectMark(index)
 end, {})
 
-cmd("CycleMarkN", function()
+vim.api.nvim_create_user_command("CycleMarkN", function()
   local _, bundle = require("track.util").root_and_bundle()
   if not bundle then return end
   index = (index - 2 + #bundle.views) % #bundle.views + 1
