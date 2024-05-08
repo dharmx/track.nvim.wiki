@@ -25,6 +25,6 @@ end, {})
 ```lua
 for serial = 1, 9 do
   local key = tostring(serial)
-  vim.keymap.set("n", "<space>" .. serial, "<cmd>SelectMark " .. serial .. "<cr>")
+  vim.keymap.set("n", "<space>" .. key, "<cmd>SelectMark " .. key .. "<cr>")
 end
 ```
