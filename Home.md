@@ -42,16 +42,16 @@ is better suited to a part of a project that you might be working on.
 Consider the following example for instance.
 
 Working at documenting your project will require you to frequent
-README.md, CONRIBUTING.md and doc/index.html (say) files and writing tests for your project
-would require you to frequent the tests/mocks.java, tests/fixtures.java and https://junit.com
+`README.md, CONRIBUTING.md and doc/index.html` (say) files and writing tests for your project
+would require you to frequent the `tests/mocks.java, tests/fixtures.java and https://junit.com`
 files and sites.
 
 Normally, without bundles one may put all project files in
-the mark-list or, remove files README.md, CONRIBUTING.md and doc/index.html and _then_ add
-tests/mocks.java, tests/fixtures.java and https://junit.com files and vice-versa. This adds overhead.
+the mark-list or, remove files `README.md, CONRIBUTING.md and doc/index.html` and _then_ add
+`tests/mocks.java, tests/fixtures.java and https://junit.com` files and vice-versa. This adds **overhead**.
 
-Now, with bundles you just need to **stash** the current bundle which contains README.md, CONRIBUTING.md and doc/index.html
-and add tests/mocks.java, tests/fixtures.java and https://junit.com to the new bundle.
+Now, with bundles you just need to **stash** the current bundle which contains `README.md, CONRIBUTING.md and doc/index.html
+and add tests/mocks.java, tests/fixtures.java and https://junit.com` to the new bundle.
 
 This is similar to GIT branches. You create feature branches for working on them separately.
 
