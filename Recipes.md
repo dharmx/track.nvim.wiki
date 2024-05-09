@@ -6,16 +6,16 @@ Select the next `Mark` in the marks list.
 local index = 0
 
 vim.api.nvim_create_user_command("CycleMarkP", function()
-  local _, bundle = require("track.util").root_and_bundle()
-  if not bundle then return end
-  index = math.max(index, math.min(#bundle.views, index)) % #bundle.views + 1
+  local _, branch = require("track.util").root_and_branch()
+  if not branch then return end
+  index = math.max(index, math.min(#branch.views, index)) % #branch.views + 1
   vim.cmd.SelectMark(index)
 end, {})
 
 vim.api.nvim_create_user_command("CycleMarkN", function()
-  local _, bundle = require("track.util").root_and_bundle()
-  if not bundle then return end
-  index = (index - 2 + #bundle.views) % #bundle.views + 1
+  local _, branch = require("track.util").root_and_branch()
+  if not branch then return end
+  index = (index - 2 + #branch.views) % #branch.views + 1
   vim.cmd.SelectMark(index)
 end, {})
 ```
