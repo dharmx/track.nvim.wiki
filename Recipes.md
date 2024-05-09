@@ -47,32 +47,25 @@ local media = {
   ["pdf"] = true,
 }
 
+local function open(mark)
+  if mark.type == "file" and media[mark.path:match(".+%.(.+)$")] then
+    vim.fn.jobstart({ "xdg-open", mark:absolute() }, { detach = true })
+  else
+    require("track.util").open_entry(mark)
+  end
+end
+
 require("track").setup({
   pickers = {
     pad = {
-      hooks = {
-        on_choose = function(mark)
-          if mark.type == "file" and media[mark.path:match(".+%.(.+)$")] then
-            vim.fn.jobstart({ "xdg-open", mark:absolute() }, { detach = true })
-          else
-            require("track.util").open_entry(mark)
-          end
-        end,
-      }
+      hooks = { on_choose = open }
     },
     views = {
       hooks = {
         on_choose = function(self)
           local entries = vim.F.if_nil(self:get_multi_selection(), {})
           if #entries == 0 then table.insert(entries, self:get_selection()) end
-          for _, entry in ipairs(entries) do
-            local mark = entry.value
-            if mark.type == "file" and media[mark.path:match(".+%.(.+)$")] then
-              vim.fn.jobstart({ "xdg-open", mark:absolute() }, { detach = true })
-            else
-              require("track.util").open_entry(mark)
-            end
-          end
+          for _, entry in ipairs(entries) do open(entry.value) end
         end,
       },
     },
