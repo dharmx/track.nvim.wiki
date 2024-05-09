@@ -1,18 +1,6 @@
 Some features need special attention when using. Workarounds are always being on the way.
 But, for the time being be careful.
 
-## Marking when pad icons are enabled.
-
-If `Pad` UI has `disable_devicons` set to `false` then, file paths (not URIs) that contains
-spaces i.e. `~/Documents/cv for applying as reddit mod.md` then the file that will actually
-be saved is `for applying as reddit mod.md` only.
-
-A workaround for this is to have a dot or, any placeholder at the very beginning of the path
-i.e., `= ~/Documents/cv for applying as reddit mod.md` this way only `= ` will be eliminated
-and `~/Documents/cv for applying as reddit mod.md` will be saved.
-
-Be aware that, `config.pad.disable_devicons` is set to `true` by default.
-
 ## Unmarking manpages and commands.
 
 This might not work all the time. No fixes for this.
