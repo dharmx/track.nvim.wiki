@@ -16,10 +16,10 @@ The said "things" could be one or, more of the following.
 This plugin borrows its core concept from GIT. See the following.
 
 1. We have a `Root` which is essentially the project directory that GIT will track.
-2. Then on the next level we have `Bundle` which is similar to branches in GIT.
+2. Then on the next level we have `Branch` which is similar to branches in GIT.
 3. And, on the final level we have the marks i.e. the files, binaries, medias, etc. In terms of GIT, these are the actual files that GIT will track.
 
-Note that, Root is just a list of Bundles and a Bundle is a list of Marks. This exists so that you can have several versions of your marks list
+Note that, Root is just a list of Branches and a Branch is a list of Marks. This exists so that you can have several versions of your marks list
 for working on specific parts of your project (say).
 
 The credit to this idea goes to [@nikfp](https://github.com/nikfp).
@@ -29,12 +29,12 @@ The credit to this idea goes to [@nikfp](https://github.com/nikfp).
 # Root
 
 Root represents a directory in track.nvim. This is synonymous to current working directory.
-A root will contain a map of bundles and the bundles will contain marks. A root will
-also contain a `main` key which (just like GIT) will be the default bundle of the root.
+A root will contain a map of branches and the branches will contain marks. A root will
+also contain a `main` key which (just like GIT) will be the default branch of the root.
 
-A `Root` will always contain a `main` bundle which is not removable.
+A `Root` will always contain a `main` branch which is not removable.
 
-# Bundle
+# Branch
 
 A virtual marks list. Allows one to create different versions of marks that
 is better suited to a part of a project that you might be working on.
@@ -46,12 +46,12 @@ Working at documenting your project will require you to frequent
 would require you to frequent the `tests/mocks.java, tests/fixtures.java and https://junit.com`
 files and sites.
 
-Normally, without bundles one may put all project files in
+Normally, without branches one may put all project files in
 the mark-list or, remove files `README.md, CONRIBUTING.md and doc/index.html` and _then_ add
 `tests/mocks.java, tests/fixtures.java and https://junit.com` files and vice-versa. This adds **overhead**.
 
-Now, with bundles you just need to **stash** the current bundle which contains `README.md, CONRIBUTING.md and doc/index.html
-and add tests/mocks.java, tests/fixtures.java and https://junit.com` to the new bundle.
+Now, with branches you just need to **stash** the current branch which contains `README.md, CONRIBUTING.md and doc/index.html
+and add tests/mocks.java, tests/fixtures.java and https://junit.com` to the new branch.
 
 This is similar to GIT branches. You create feature branches for working on them separately.
 
