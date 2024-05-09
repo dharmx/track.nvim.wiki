@@ -1,0 +1,1 @@
+Documentation is still sparse as this plugin is still a work in progress.
