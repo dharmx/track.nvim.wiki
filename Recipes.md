@@ -48,7 +48,7 @@ local media = {
 }
 
 local function open(mark)
-  if mark.type == "file" and media[mark.path:match(".+%.(.+)$")] then
+  if mark.type == "file" and media[mark.uri:match(".+%.(.+)$")] then
     vim.fn.jobstart({ "xdg-open", mark:absolute() }, { detach = true })
   else
     require("track.util").open_entry(mark)
