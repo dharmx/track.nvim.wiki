@@ -58,7 +58,7 @@ end
 require("track").setup({
   pickers = {
     pad = {
-      hooks = { on_choose = open }
+      hooks = { on_choose = open },
     },
     views = {
       hooks = {
