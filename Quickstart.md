@@ -14,22 +14,22 @@ Feature walk-through.
 
 Note that, you can also track commands, man-pages and help-docs.
 
-## How do bundles work?
+## How do branches work?
 
-- Open `:Track bundles`.
+- Open `:Track branches`.
 - If the picker is empty then the current directory is not being tracked.
 - Then start by marking a file in that directory `:Mark some/path/to/file` or,
   just `:Mark`.
-- Now, open `:Track bundles` again. You will see a `main` branch being created.
-- You can change the bundle name in telescope by pressing `i_<C-e>` on the entry.
-- `:StashBundle` will create another bundle with an auto-generated label and
-  replace the place of the **main** bundle.
-- Try `Track bundles` again.
-- `:AlternateBundle` will swap the current **main** bundle with the **alternate**
-  bundle. This functions the same way as Vim's default `^` mapping.
+- Now, open `:Track branches` again. You will see a `main` branch being created.
+- You can change the branch name in telescope by pressing `i_<C-e>` on the entry.
+- `:StashBranch` will create another branch with an auto-generated label and
+  replace the place of the **main** branch.
+- Try `Track branches` again.
+- `:AlternateBranch` will swap the current **main** branch with the **alternate**
+  branch. This functions the same way as Vim's default `^` mapping.
 
-Note that, there can only be one `main` bundle and one **alternate** bundle. And,
-a bundle will always have a main bundle. It is not recommended to remove it.
+Note that, there can only be one `main` branch and one **alternate** branch. And,
+a branch will always have a main branch. It is not recommended to remove it.
 
 ## How do I mark a terminal command?
 
@@ -88,25 +88,25 @@ work.
 ## What are serial mappings?
 
 Open any UI and then press any entry's line number and it'll run the
-`config.{pickers.views,pickers.bundles,pad}.hooks.on_serial` callback on it.
+`config.{pickers.views,pickers.branches,pad}.hooks.on_serial` callback on it.
 
 So, if you open `:Track pad` and press `3` then it should open the
 entry at that line number.
 
 Note that, this feature is disabled by default. Pass `serial_map = true`
-for `pickers.views`, `pickers.bundles` and `pad`.
+for `pickers.views`, `pickers.branches` and `pad`.
 
 ```lua
 require("track").setup({
   pad = { serial_map = true },
   pickers = {
-    bundles = { serial_map = true },
+    branches = { serial_map = true },
     views = { serial_map = true },
   },
 })
 ```
 
-## How do I link another `Root` into my bundle?
+## How do I link another `Root` into my Branch?
 
 Firstly, make sure you enable `switch_directory` option for `pad` and
 `pickers.views`.
