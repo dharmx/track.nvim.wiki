@@ -22,10 +22,10 @@ Note that, you can also track commands, man-pages and help-docs.
   just `:Mark`.
 - Now, open `:Track branches` again. You will see a `main` branch being created.
 - You can change the branch name in telescope by pressing `i_<C-e>` on the entry.
-- `:StashBranch` will create another branch with an auto-generated label and
+- `:NewBranch` will create another branch with an auto-generated label and
   replace the place of the **main** branch.
 - Try `Track branches` again.
-- `:AlternateBranch` will swap the current **main** branch with the **alternate**
+- `:SwapBranch` will swap the current **main** branch with the **alternate**
   branch. This functions the same way as Vim's default `^` mapping.
 
 Note that, there can only be one `main` branch and one **alternate** branch. And,
@@ -45,7 +45,7 @@ See <samp>:help terminal</samp> for more details.
 - Open terminal by `:edit term:///home/dharmx//rg --files \| awk -F'.' '{print $NF}'`
 - Then `:Mark` that buffer.
 - Open `:Track` and you should see the command being stored there.
-- Run it by pressing enter and it should run that command in that particualar directory.
+- Run it by pressing enter and it should run that command in that particular directory.
 
 Note that, if you mark with `:edit` then you would only need to escape pipes i.e. `| -> \|`.
 
