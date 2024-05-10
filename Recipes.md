@@ -9,14 +9,14 @@ vim.api.nvim_create_user_command("CycleMarkP", function()
   local _, branch = require("track.util").root_and_branch()
   if not branch then return end
   index = math.max(index, math.min(#branch.views, index)) % #branch.views + 1
-  vim.cmd.SelectMark(index)
+  vim.cmd.OpenMark(index)
 end, {})
 
 vim.api.nvim_create_user_command("CycleMarkN", function()
   local _, branch = require("track.util").root_and_branch()
   if not branch then return end
   index = (index - 2 + #branch.views) % #branch.views + 1
-  vim.cmd.SelectMark(index)
+  vim.cmd.OpenMark(index)
 end, {})
 ```
 
@@ -27,7 +27,7 @@ Global mark selection mappings similar to harpoons. Depends on [xdg-open](https:
 ```lua
 for serial = 1, 9 do
   local key = tostring(serial)
-  vim.keymap.set("n", "<space>" .. key, "<cmd>SelectMark " .. key .. "<cr>")
+  vim.keymap.set("n", "<space>" .. key, "<cmd>OpenMark " .. key .. "<cr>")
 end
 ```
 
