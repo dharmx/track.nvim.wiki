@@ -1,7 +1,7 @@
 Some features need special attention when using. Workarounds are always being on the way.
 But, for the time being be careful.
 
-## Unmarking manpages and commands.
+## Unmarking terminal commands.
 
 This might not work all the time. No fixes for this.
 
