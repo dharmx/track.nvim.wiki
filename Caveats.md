@@ -38,4 +38,4 @@ through a keymap) will likely not work (╥_╥)
 ## Websites cannot be unmarked.
 
 There is no way of doing that (DUH). You'd need to open an UI and then press `dd`
-on the entry that is a website.
+on the website entry.
