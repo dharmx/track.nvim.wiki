@@ -9,7 +9,7 @@ The said "things" could be one or, more of the following.
 - Offline images, audios, videos, etc.
 - Manuals i.e. `man find(1)`, etc.
 - Terminal commands that you do not want to run again.
-- And, more (Except your biological mother).
+- And, more (Except your biological mother. She is too over-weight).
 
 ## Inpiration
 
