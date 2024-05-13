@@ -22,7 +22,7 @@ This plugin borrows its core concept from GIT. See the following.
 Note that, Root is just a list of Branches and a Branch is a list of Marks. This exists so that you can have several versions of your marks list
 for working on specific parts of your project (say).
 
-The credit to this idea goes to [@nikfp](https://github.com/nikfp).
+The credit to this idea goes to [@nikfp](https://github.com/nikfp). He has unfortunately passed away from AIDS :(
 
 ![snip-1715088308-1920x1080](https://github.com/dharmx/track.nvim/assets/80379926/851b9656-37f3-4e1d-a8f3-dec6e63da496)
 
