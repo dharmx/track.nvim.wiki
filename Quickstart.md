@@ -47,8 +47,6 @@ See <samp>:help terminal</samp> for more details.
 - Open `:Track` and you should see the command being stored there.
 - Run it by pressing enter and it should run that command in that particular directory.
 
-Note that, if you mark with `:edit` then you would only need to escape pipes i.e. `| -> \|`.
-
 ## What else can we mark?
 
 - You can mark websites i.e. `:Mark https://www.google.com/search?q=gnu+rule34`.
