@@ -3,19 +3,19 @@
 Select the next `Mark` in the marks list.
 
 ```lua
-local index = 0
+local index = 1
 
 vim.api.nvim_create_user_command("CycleMarkP", function()
   local _, branch = require("track.util").root_and_branch()
   if not branch then return end
-  index = math.max(index, math.min(#branch.views, index)) % #branch.views + 1
+  index = (index == 1) and #branch.views or (index - 1)
   vim.cmd.OpenMark(index)
 end, {})
 
 vim.api.nvim_create_user_command("CycleMarkN", function()
   local _, branch = require("track.util").root_and_branch()
   if not branch then return end
-  index = (index - 2 + #branch.views) % #branch.views + 1
+  index = (index == #branch.views) and 1 or (index + 1)
   vim.cmd.OpenMark(index)
 end, {})
 ```
